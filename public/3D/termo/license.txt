@@ -1,0 +1,11 @@
+Model Information:
+* title:	Termo Tesla-thermos
+* source:	https://sketchfab.com/3d-models/termo-tesla-thermos-ae8e9b8f6ecf484ca27f3d38db22435b
+* author:	Mario.Meza (https://sketchfab.com/uriel19961810)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Termo Tesla-thermos" (https://sketchfab.com/3d-models/termo-tesla-thermos-ae8e9b8f6ecf484ca27f3d38db22435b) by Mario.Meza (https://sketchfab.com/uriel19961810) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

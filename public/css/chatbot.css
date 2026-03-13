@@ -1,0 +1,133 @@
+/* Estilos generales para el chatbot */
+
+.chatbot-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 18px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1001;
+    transition: transform 0.3s ease-in-out;
+}
+
+.chatbot-btn:hover {
+    background-color: #000000;
+    transform: scale(1.1);
+}
+
+/* Ícono dentro del botón */
+.chatbot-icon {
+    font-size: 20px;
+}
+
+/* Estilos para el chatbot */
+#chatbot {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 350px;
+    max-height: 500px;
+    background-color: #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    z-index: 1000;
+    overflow: hidden;
+    transform: translateY(50px);
+    opacity: 0;
+    transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+#chatbot.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* Encabezado del chatbot */
+.chatbot-header {
+    background-color: #000;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px 15px 0 0;
+}
+
+.chatbot-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.close-btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Cuerpo del chatbot */
+.chatbot-body {
+    padding: 15px;
+    color: #333;
+    font-size: 14px;
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+/* Pie del chatbot */
+.chatbot-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f7f7f7;
+    border-radius: 0 0 15px 15px;
+}
+
+/* Campo de texto */
+#chat-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Botón con ícono de avión negro */
+#send-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+#send-btn i {
+    font-size: 16px;
+}
+
+#send-btn:hover {
+    background-color: #000000;
+    color: #ffffff;
+    transform: scale(1.1);
+}
